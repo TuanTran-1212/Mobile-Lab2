@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Lap Trinh Mobile\\Lab2\\Q1\\Q1WebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C720DC6-3201-4363-B5F7-A08CFCAB2BEE}|Q1WebAPI\\Q1WebAPI.csproj|d:\\lap trinh mobile\\lab2\\q1\\q1webapi\\q1webapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C720DC6-3201-4363-B5F7-A08CFCAB2BEE}|Q1WebAPI\\Q1WebAPI.csproj|solutionrelative:q1webapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C720DC6-3201-4363-B5F7-A08CFCAB2BEE}|Q1WebAPI\\Q1WebAPI.csproj|D:\\Lap Trinh Mobile\\Lab2\\Q1\\Q1WebAPI\\q1webapi\\models\\model1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C720DC6-3201-4363-B5F7-A08CFCAB2BEE}|Q1WebAPI\\Q1WebAPI.csproj|solutionrelative:q1webapi\\models\\model1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C720DC6-3201-4363-B5F7-A08CFCAB2BEE}|Q1WebAPI\\Q1WebAPI.csproj|D:\\Lap Trinh Mobile\\Lab2\\Q1\\Q1WebAPI\\q1webapi\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{4C720DC6-3201-4363-B5F7-A08CFCAB2BEE}|Q1WebAPI\\Q1WebAPI.csproj|solutionrelative:q1webapi\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "D:\\Lap Trinh Mobile\\Lab2\\Q1\\Q1WebAPI\\Q1WebAPI\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "Q1WebAPI\\Controllers\\BooksController.cs",
+              "ToolTip": "D:\\Lap Trinh Mobile\\Lab2\\Q1\\Q1WebAPI\\Q1WebAPI\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "Q1WebAPI\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwBMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:46:24.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Model1.cs",
+              "DocumentMoniker": "D:\\Lap Trinh Mobile\\Lab2\\Q1\\Q1WebAPI\\Q1WebAPI\\Models\\Model1.cs",
+              "RelativeDocumentMoniker": "Q1WebAPI\\Models\\Model1.cs",
+              "ToolTip": "D:\\Lap Trinh Mobile\\Lab2\\Q1\\Q1WebAPI\\Q1WebAPI\\Models\\Model1.cs",
+              "RelativeToolTip": "Q1WebAPI\\Models\\Model1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:35:30.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\Lap Trinh Mobile\\Lab2\\Q1\\Q1WebAPI\\Q1WebAPI\\Models\\Model1.edmx",
+              "RelativeDocumentMoniker": "Q1WebAPI\\Models\\Model1.edmx",
+              "ToolTip": "D:\\Lap Trinh Mobile\\Lab2\\Q1\\Q1WebAPI\\Q1WebAPI\\Models\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "Q1WebAPI\\Models\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-01-20T10:32:26.544Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
